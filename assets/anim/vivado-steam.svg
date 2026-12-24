@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-labelledby="title description" xml:lang="en">
+  <title id="title">Recent Activity — Vivado Design Suite</title>
+  <desc id="description">Steam: 115.2 hours past 2 weeks. VIVADO HLx Editions. 23,112 hrs on record. Currently In-Game. Achievement Progress 29 of 161, a pixel flag and +24. Screenshot 1. Review 1.</desc>
+  <style>
+    text { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-variant-numeric: tabular-nums }
+    @media (prefers-reduced-motion: reduce) { .motion { display: none } }
+  </style>
+  <defs>
+    <linearGradient id="night" x2=".72" y2="1">
+      <stop stop-color="#132d43"/><stop offset=".48" stop-color="#101d30"/><stop offset="1" stop-color="#0c1221"/>
+    </linearGradient>
+    <radialGradient id="sky" cx=".12" cy="0" r=".76">
+      <stop stop-color="#187a97" stop-opacity=".38"/><stop offset="1" stop-color="#155577" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violet" cx="1" cy=".85" r=".6">
+      <stop stop-color="#544481" stop-opacity=".32"/><stop offset="1" stop-color="#544481" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x2=".4" y2="1">
+      <stop stop-color="#9be9ff" stop-opacity=".6"/><stop offset=".5" stop-color="#87a9d8" stop-opacity=".13"/><stop offset="1" stop-color="#aaacff" stop-opacity=".29"/>
+    </linearGradient>
+    <linearGradient id="steam" x2="0" y2="1">
+      <stop stop-color="#102340"/><stop offset=".58" stop-color="#124477"/><stop offset="1" stop-color="#198cd0"/>
+    </linearGradient>
+    <clipPath id="disc"><circle cx="32" cy="32" r="32"/></clipPath>
+    <filter id="shadow" x="-15%" y="-25%" width="130%" height="160%" color-interpolation-filters="sRGB">
+      <feDropShadow dy="11" stdDeviation="14" flood-color="#030810" flood-opacity=".38"/>
+    </filter>
+    <clipPath id="banner"><rect width="900" height="336" rx="28"/></clipPath>
+    <linearGradient id="paper" x2=".5" y2="1">
+      <stop stop-color="#f7fafb"/><stop offset=".27" stop-color="#fff"/><stop offset=".78" stop-color="#fff"/><stop offset="1" stop-color="#f1f5ef"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2=".24" y2="1">
+      <stop stop-color="#f3dd4c"/><stop offset=".44" stop-color="#fffcd1"/><stop offset="1" stop-color="#ffe765"/>
+    </linearGradient>
+    <linearGradient id="silk" x1="0" y1=".9" x2="1" y2=".26">
+      <stop stop-color="#f1db31"/><stop offset=".31" stop-color="#e6950b"/><stop offset=".49" stop-color="#b8bd06"/><stop offset=".69" stop-color="#81ba16"/><stop offset="1" stop-color="#279641"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1=".07" y1="1" x2=".95" y2="0">
+      <stop stop-color="#a19200"/><stop offset=".25" stop-color="#c9d412"/><stop offset=".54" stop-color="#8cc823"/><stop offset=".84" stop-color="#5fb443"/><stop offset="1" stop-color="#188346"/>
+    </linearGradient>
+    <linearGradient id="satin" x1=".32" y1=".34" x2=".63" y2=".73">
+      <stop stop-color="#fff" stop-opacity="0"/><stop offset=".48" stop-color="#f8ffce" stop-opacity=".57"/><stop offset=".84" stop-color="#fff" stop-opacity=".03"/><stop offset="1" stop-color="#325900" stop-opacity=".33"/>
+    </linearGradient>
+    <linearGradient id="gold" x2=".8" y2="1">
+      <stop stop-color="#fff484"/><stop offset=".6" stop-color="#dfc52e"/><stop offset="1" stop-color="#ad8a10"/>
+    </linearGradient>
+    <linearGradient id="type" x2=".15" y2="1">
+      <stop stop-color="#626978"/><stop offset="1" stop-color="#353e4a"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="1" y2=".8">
+      <stop stop-color="#273d54" stop-opacity=".86"/><stop offset=".57" stop-color="#203047" stop-opacity=".72"/><stop offset="1" stop-color="#32334f" stop-opacity=".68"/>
+    </linearGradient>
+    <linearGradient id="progress">
+      <stop stop-color="#619dff"/><stop offset="1" stop-color="#5ce2ee"/>
+    </linearGradient>
+    <linearGradient id="sheen">
+      <stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".53"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="metal" x2=".7" y2="1">
+      <stop stop-color="#c5d4e0"/><stop offset=".35" stop-color="#526379"/><stop offset=".6" stop-color="#344055"/><stop offset="1" stop-color="#94a2b7"/>
+    </linearGradient>
+    <clipPath id="earned"><rect width="108.075" height="18" rx="9"/></clipPath>
+  </defs>
+
+  <rect width="1000" height="1000" rx="52" fill="url(#night)"/>
+  <rect width="1000" height="1000" rx="52" fill="url(#sky)"/>
+  <rect width="1000" height="1000" rx="52" fill="url(#violet)"/>
+  <rect x="1.5" y="1.5" width="997" height="997" rx="50.5" fill="none" stroke="url(#rim)" stroke-width="3"/>
+
+  <!-- Steam activity header -->
+  <g transform="translate(50 38)">
+    <g clip-path="url(#disc)">
+      <circle cx="32" cy="32" r="32" fill="url(#steam)"/>
+      <path d="M19 37 29 22A14 14 0 1 1 43 36L29 46Z" fill="#fff"/>
+      <circle cx="43" cy="22" r="10.5" fill="#14365f"/>
+      <circle cx="43" cy="22" r="7.5" fill="#fff"/>
+      <circle cx="22" cy="45" r="10.5" fill="#fff"/>
+      <circle cx="22" cy="45" r="7.5" fill="#145381"/>
+      <path d="M-4 34 22 45" stroke="#fff" stroke-width="11" stroke-linecap="round"/>
+    </g>
+    <circle cx="32" cy="32" r="32" fill="none" stroke="#aff1ff" stroke-opacity=".33" stroke-width="1.5"/>
+  </g>
+  <text x="134" y="85" font-size="44" font-weight="600" letter-spacing="-1.2" fill="#f8fbff">Recent Activity</text>
+  <text x="950" y="82" text-anchor="end" font-size="29" fill="#d0e2f3"><tspan font-size="34" font-weight="700" fill="#8ce4ff">115.2</tspan> hours past 2 weeks</text>
+
+  <!-- The wide white Vivado artwork retains its original aspect ratio. -->
+  <g transform="translate(50 138)">
+    <rect width="900" height="336" rx="28" fill="#fff" filter="url(#shadow)"/>
+    <g clip-path="url(#banner)">
+      <rect width="900" height="336" fill="url(#paper)"/>
+      <path d="M-6 153C100 168 141 282 327 295Q433 309 565 232L451 365H-6Z" fill="url(#sun)" opacity=".84"/>
+      <path d="M-8 207C140 271 235 318 385 296L447 349H-8Z" fill="#fffce4" opacity=".57"/>
+      <g fill="none" stroke="#fff" opacity=".66">
+        <path d="M-4 166C95 184 182 318 367 298M-4 175C86 193 197 311 349 300M-4 184C121 218 195 306 364 299" stroke-width="2"/>
+        <path d="M-8 234Q163 321 338 309M-8 249Q152 334 346 311M-8 268Q165 345 350 313M-8 284Q144 356 342 316M-8 304Q145 361 354 321" stroke-width="3"/>
+      </g>
+      <path d="M389 339C560 269 706 108 795-6H935C817 157 631 270 427 348Z" fill="url(#leaf)"/>
+      <path d="M391 337C574 254 719 104 795-6H876C786 138 646 248 391 337Z" fill="url(#satin)"/>
+      <path d="M469 303C634 201 736 85 800-6H837C779 82 658 212 469 303Z" fill="#efffd4" opacity=".54"/>
+      <path d="M-6 200C172 258 274 346 500 258 684 186 784 97 846-6H929C836 146 604 262 393 302 247 331 97 243-6 208Z" fill="url(#silk)"/>
+      <path d="M-4 204C163 255 282 363 533 251 725 165 817 74 858-5H927C801 173 582 260 399 300 255 333 116 253-4 204Z" fill="url(#satin)"/>
+      <g fill="none" stroke-linecap="round">
+        <path d="M-3 201C177 256 283 348 504 255 705 171 781 95 842-5" stroke="#fff4a4" stroke-width="3" opacity=".86"/>
+        <path d="M-4 208C198 279 262 350 501 276 703 214 823 118 906 8" stroke="#6b7105" stroke-width="2.5" opacity=".36"/>
+        <path d="M394 338C586 271 794 169 910 10" stroke="#467808" stroke-width="4" opacity=".7"/>
+        <path d="M441 316C635 227 781 139 894-6M464 300C637 219 790 108 870-6M543 248C708 169 805 76 855-6M620 206C718 158 829 57 865-6M566 239C690 168 806 53 838-6" stroke="#eaffbb" stroke-width="1.5" opacity=".43"/>
+      </g>
+      <!-- Geometric VIVADO lettering, with the three folded facets. -->
+      <g transform="translate(-31 -8) scale(1.1)" aria-label="VIVADO">
+        <path fill="url(#type)" fill-rule="evenodd" d="M149 89h7.8l22.5 60L202 89h7.5l-27 71h-6.7ZM217 89h7v71h-7ZM231 89h7.8l22.5 60L284 89h7.5l-27 71h-6.7ZM275 160l29-71h7l29 71h-7.8l-8.4-21.5h-32.6l-8.5 21.5Zm18.7-28h27.6l-13.8-34ZM346 89h23c22 0 34 12.5 34 35.5S391 160 369 160h-23Zm7 6.5v58h16c17.5 0 27-9.6 27-29s-9.5-29-27-29ZM442 87.5c20 0 32 15 32 37s-12 37-32 37-32-15-32-37 12-37 32-37Zm0 6.5c-15.6 0-25 11.5-25 30.5s9.4 30.5 25 30.5 25-11.5 25-30.5S457.6 94 442 94Z"/>
+        <g transform="translate(482 39)">
+          <path d="M0 50 25 30V61L0 81Z" fill="#929d14"/>
+          <path d="M0 50 25 30 16 54 0 81Z" fill="#beb51a"/>
+          <path d="M20 0 48 15 54 46 25 30Z" fill="url(#gold)"/>
+          <path d="M20 0 48 15 54 46Z" fill="#f0e652"/>
+          <path d="M25 61 54 46 83 59 53 73Z" fill="#d0d632"/>
+          <path d="M25 61 54 46 83 59Z" fill="#ece85d"/>
+        </g>
+        <text x="470" y="201" font-size="36" font-weight="600" text-anchor="end" fill="#434b55" letter-spacing="-1.1">HLx Editions</text>
+      </g>
+    </g>
+    <rect x="1" y="1" width="898" height="334" rx="27" fill="none" stroke="#fff" stroke-opacity=".72" stroke-width="2"/>
+  </g>
+
+  <text x="50" y="558" font-size="52" font-weight="700" letter-spacing="-1.7" fill="#f8faff">Vivado Design Suite</text>
+  <text x="52" y="613" font-size="32" fill="#b9cce1"><tspan font-weight="600" fill="#e6f1ff">23,112</tspan> hrs on record</text>
+  <g transform="translate(632 534)">
+    <rect x="1" y="1" width="316" height="66" rx="33" fill="#123639" stroke="#317568" stroke-width="2"/>
+    <circle cx="34" cy="34" r="16" fill="#65f2b0" opacity=".12"/>
+    <circle cx="34" cy="34" r="8" fill="#6af5b7"/>
+    <text x="59" y="44" font-size="27" font-weight="600" fill="#99ffce">Currently In-Game</text>
+  </g>
+
+  <!-- 600 × 29 / 161 = 108.075. Only the reflection moves. -->
+  <rect x="50" y="662" width="900" height="288" rx="34" fill="url(#glass)" filter="url(#shadow)"/>
+  <rect x="51" y="663" width="898" height="286" rx="33" fill="none" stroke="url(#rim)" stroke-width="2"/>
+  <text x="86" y="733" font-size="35" font-weight="600" letter-spacing="-.7" fill="#f4f8ff">Achievement Progress</text>
+  <text x="686" y="733" text-anchor="end" font-size="31" font-weight="600" fill="#aedcff">29 of 161</text>
+  <g transform="translate(86 768)">
+    <rect x="-1" y="-1" width="602" height="21" rx="10.5" fill="#091424" stroke="#3f5269" stroke-width="2"/>
+    <g clip-path="url(#earned)">
+      <rect width="108.075" height="18" fill="url(#progress)"/>
+      <path d="M2 2h105" stroke="#fff" stroke-width="2" opacity=".38"/>
+      <path class="motion" d="M-64 0h48l-8 18h-48Z" fill="url(#sheen)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;194 0;194 0" keyTimes="0;.36;1" dur="6s" repeatCount="indefinite"/>
+      </path>
+    </g>
+  </g>
+  <!-- Pixel flag in its notched metal achievement frame. -->
+  <g transform="translate(718 700)">
+    <path d="M13 2H79L90 13V79L79 90H13L2 79V13Z" fill="#090f17" stroke="url(#metal)" stroke-width="4"/>
+    <path d="M16 7H76L85 16V76L76 85H16L7 76V16Z" fill="none" stroke="#2c3745" stroke-width="2"/>
+    <path d="M10 22H20V27H75V71H42V64H20V77H16V26H10Z" fill="#fff"/>
+    <path d="M28 38h7v10h-7zm19 0h7v10h-7z" fill="#10141a"/>
+    <path d="M43 57h10v2H43zm20 0h5v2h-5z" fill="#bac4cd"/>
+  </g>
+  <rect x="826" y="701" width="88" height="90" rx="17" fill="#172339" stroke="#526480" stroke-width="2"/>
+  <text x="870" y="758" font-size="33" font-weight="600" fill="#f2f6ff" text-anchor="middle">+24</text>
+
+  <path d="M86 829h828M500 856v64" stroke="#9cb8d7" stroke-opacity=".23" stroke-width="2"/>
+  <g transform="translate(157 865)" stroke="#94d6ff" stroke-width="3.6" fill="none" stroke-linejoin="round">
+    <path d="M7 13h6l4-6h14l4 6h6a5 5 0 0 1 5 5v19a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V18a5 5 0 0 1 5-5Z"/>
+    <circle cx="24" cy="27" r="8.5"/><path d="M37 20h3"/>
+  </g>
+  <text x="222" y="900" font-size="32" font-weight="500" fill="#edf6ff">Screenshot 1</text>
+  <g transform="translate(635 865)" stroke="#94d6ff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M4 20h9v22H4zM13 22l7-7q3-4 4-12 8 0 7 8l-1 7h10q6 0 5 6l-4 14q-1 4-6 4H13"/>
+  </g>
+  <text x="700" y="900" font-size="32" font-weight="500" fill="#edf6ff">Review 1</text>
+</svg>
