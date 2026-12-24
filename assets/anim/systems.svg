@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="40" viewBox="0 0 136 40" fill="none">
+  <rect x=".75" y=".75" width="134.5" height="38.5" rx="8" fill="#101e34" stroke="#425e80" stroke-width="1.5"/>
+  <path d="M36 1v38" stroke="#425e80"/>
+  <g stroke="#8fcdff" stroke-width="2.3" stroke-linecap="round">
+    <rect x="7" y="10" width="22" height="16" rx="2"/>
+    <path d="M18 26v4m-6 0h12m-13-16 4 4-4 4m7 0h5"/>
+  </g>
+  <path d="M46 11h78M46 20h78M46 29h78" stroke="#3f5c7e" stroke-width="4" stroke-linecap="round"/>
+  <path d="M46 11h48M46 20h24M46 29h62" stroke="#8fcdff" stroke-width="4" stroke-linecap="round"/>
+  <style>@media (prefers-reduced-motion: reduce) { .motion { display: none } }</style>
+  <path class="motion" d="M70 20h50" stroke="#60e2cf" stroke-width="4" stroke-linecap="round" stroke-dasharray="50 50">
+    <animate attributeName="stroke-dashoffset" values="44;15;30;8;44" dur="8s" repeatCount="indefinite"/>
+  </path>
+</svg>

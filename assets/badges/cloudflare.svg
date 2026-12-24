@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="121" height="28" viewBox="0 0 121 28" role="img" aria-labelledby="title" xml:lang="fr">
+  <title id="title">Web · Cloudflare</title>
+  <rect width="121" height="28" rx="5" fill="#ffad67"/>
+  <path d="M5 0H34V28H5a5 5 0 0 1-5-5V5a5 5 0 0 1 5-5Z" fill="#192333"/>
+  <g transform="translate(8 5) scale(.75)" color="#ffad67" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1 16q0-5 5-5a7 7 0 0 1 14-1l-3 6ZM19 16l2-5q3 1 3 5ZM1 18h22v1H1Z" fill="currentColor" stroke="none"/><path d="M6 14h10" stroke="#192333" stroke-width="1.5"/>
+  </g>
+  <text x="77.5" y="18.5" text-anchor="middle" font-family="Arial, 'Liberation Sans', sans-serif" font-size="12.5" font-weight="bold" fill="#091221">Cloudflare</text>
+</svg>

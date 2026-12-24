@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="480" height="234" viewBox="0 0 480 234" role="img" aria-labelledby="title" xml:lang="fr">
+  <title id="title">dom0ng · Logiciel · Matériel · Sécurité</title>
+  <style>
+    text { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace }
+    @media (prefers-reduced-motion: no-preference) {
+      g text { animation: type .8s steps(8) backwards; transform-box: fill-box }
+      g text:nth-of-type(2) { animation-delay: .9s }
+      g text:nth-of-type(3) { animation-delay: 1.8s }
+    }
+    @keyframes type { from { clip-path: inset(0 100% 0 0) } to { clip-path: inset(0) } }
+    @media (prefers-reduced-motion: reduce) { .motion { display: none } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".4">
+      <stop stop-color="#0b1424"/><stop offset="1" stop-color="#142643"/>
+    </linearGradient>
+    <linearGradient id="light" x2=".9" y2=".5">
+      <stop stop-color="#65ffe0"/><stop offset=".5" stop-color="#93caff"/><stop offset="1" stop-color="#ab97ff"/>
+    </linearGradient>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="1" fill="#305072"/>
+    </pattern>
+    <path id="tile" d="M-74-4-8-39Q0-43 8-39L74-4Q82 0 74 4L8 39Q0 43-8 39L-74 4Q-82 0-74-4Z"/>
+    <g id="layer" stroke-linejoin="round">
+      <path d="M-78 0H78v9L0 51-78 9Z" fill="#101b35"/>
+      <use xlink:href="#tile" y="8" fill="#102543" stroke="currentColor"/>
+      <use xlink:href="#tile" fill="#1c3859" stroke="currentColor" stroke-width="2"/>
+      <path d="M-52 0 0-27 52 0 0 27Z" fill="#0e203d" stroke="currentColor" opacity=".75"/>
+    </g>
+    <g id="chevron" fill="none" stroke-width="3" stroke="currentColor" stroke-linejoin="round"><path d="m0-6 6 6-6 6"/></g>
+  </defs>
+  <rect x="1" y="1" width="478" height="232" rx="16" fill="url(#bg)" stroke="#496589" stroke-width="2"/>
+  <path d="M2 45h476" stroke="#365274"/>
+  <circle cx="23" cy="23" r="5" fill="#61ebcf"/><circle cx="41" cy="23" r="5" fill="#82bbff"/><circle cx="59" cy="23" r="5" fill="#af9df3"/>
+  <text x="240" y="29" fill="#c4d9fa" font-size="17" text-anchor="middle">dom0ng@home:~$</text>
+  <path d="M438 19l5 5-5 5m9-1h10" fill="none" stroke="#85a8d8" stroke-width="2"/>
+  <rect x="234" y="50" width="238" height="175" fill="url(#grid)"/>
+  <g transform="translate(354 143)">
+    <g fill="none" stroke="#4975a1" stroke-width="1.5">
+      <path d="M-52 38-90 58h-26M46 45l29 15h29M36-51l27-14h29M-49-45l-25-13h-30"/>
+      <circle cx="-116" cy="58" r="3"/><circle cx="104" cy="60" r="3"/>
+      <circle cx="92" cy="-65" r="3"/><circle cx="-104" cy="-58" r="3"/>
+    </g>
+    <use xlink:href="#layer" color="#a594fe" y="25"/>
+    <use xlink:href="#layer" color="#71baff" y="-6"/>
+    <g transform="translate(0 -37)">
+      <use xlink:href="#layer" color="#6fe3d7"/>
+      <path d="M33-4 0-21-37 0 0 21 33 4M16-3 0-11-18 0 0 11 16 3" fill="none" stroke="url(#light)" stroke-width="4" stroke-linejoin="round"/>
+    </g>
+    <g class="motion" fill="none" stroke="#bbffee" stroke-width="3" stroke-linecap="round" stroke-dasharray="23 325">
+      <use xlink:href="#tile" y="-37">
+        <animate attributeName="stroke-dashoffset" values="0;-348" dur="7s" repeatCount="indefinite"/>
+      </use>
+    </g>
+  </g>
+  <g font-size="21" font-weight="bold" fill="#ecf4ff">
+    <use xlink:href="#chevron" x="24" y="84" color="#60f1d5"/><text x="46" y="91">Logiciel</text>
+    <use xlink:href="#chevron" x="24" y="129" color="#82bbff"/><text x="46" y="136">Matériel</text>
+    <use xlink:href="#chevron" x="24" y="174" color="#bcabff"/><text x="46" y="181">Sécurité</text>
+  </g>
+  <rect class="motion" x="153" y="163" width="10" height="21" fill="#64e8cd" opacity="0">
+    <animate attributeName="opacity" values=".25;1;.25" begin="2.6s" dur="3.8s" repeatCount="indefinite"/>
+  </rect>
+</svg>

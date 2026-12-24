@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1100" height="52" viewBox="0 0 1100 52" fill="none">
+  <style>
+    @media (prefers-reduced-motion: reduce) { .signal { display: none } }
+  </style>
+  <defs>
+    <linearGradient id="trace">
+      <stop stop-color="#7394c3" stop-opacity="0"/>
+      <stop offset=".48" stop-color="#7394c3" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#478db2"/>
+    </linearGradient>
+    <path id="lane" d="M0 26h358l12-12h90l12 12h58"/>
+    <g id="wires" stroke-width="2" stroke-linejoin="round">
+      <path d="M105 34h258l12-12h67m-191-4h100l12-12h44m-5 30h103l9-9" stroke="url(#trace)"/>
+      <use xlink:href="#lane" stroke="url(#trace)"/>
+      <circle cx="411" cy="6" r="3" stroke="#7394c3"/>
+      <circle cx="446" cy="22" r="3" stroke="#7394c3"/>
+      <circle cx="398" cy="36" r="3" stroke="#7394c3"/>
+      <use class="signal" xlink:href="#lane" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-dasharray="36 574">
+        <animate attributeName="stroke-dashoffset" values="0;-610" dur="6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.32;.86;1" dur="6s" repeatCount="indefinite"/>
+      </use>
+    </g>
+  </defs>
+  <use xlink:href="#wires" color="#19b799"/>
+  <use xlink:href="#wires" transform="translate(1100 52) rotate(180)" color="#7d8ff5"/>
+  <path d="M520 26 535 6h30l15 20-15 20h-30Z" fill="#142540" stroke="#638bb5" stroke-width="2"/>
+  <path d="m537 19 7 7-7 7m12-1h13" stroke="#69efd6" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

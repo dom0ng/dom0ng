@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">dom0ng — Red Team | Hardware, Software &amp; Architecte Digital</title>
+  <desc id="desc">Un terminal et une puce FPGA sur un circuit imprimé.</desc>
+  <style>
+    text { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace }
+    .trace { fill: none; stroke: #a0bbd8; stroke-width: 1.6; stroke-linejoin: round }
+    .pulse { fill: none; stroke-linecap: round; stroke-width: 3; stroke-dasharray: 24 336 }
+    @media (prefers-reduced-motion: reduce) { .motion { display: none } }
+  </style>
+  <defs>
+    <clipPath id="panel"><rect width="1200" height="320" rx="20"/></clipPath>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#d5e2f3"/>
+    </pattern>
+    <linearGradient id="board" x2="1" y2=".3">
+      <stop stop-color="#fbfdff"/><stop offset="1" stop-color="#eaf2ff"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#a5dbf9" stop-opacity=".48"/><stop offset="1" stop-color="#a5dbf9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="package" x2=".9" y2=".45">
+      <stop stop-color="#354e71"/><stop offset=".55" stop-color="#172948"/><stop offset="1" stop-color="#263a63"/>
+    </linearGradient>
+    <linearGradient id="rim">
+      <stop stop-color="#4598f9"/><stop offset=".48" stop-color="#8dffea"/><stop offset="1" stop-color="#9384ff"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="1" y2="1">
+      <stop stop-color="#146975"/><stop offset=".55" stop-color="#112b4c"/><stop offset="1" stop-color="#354284"/>
+    </linearGradient>
+    <pattern id="cells" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect x="1" y="1" width="12" height="12" rx="2" fill="#74def3" fill-opacity=".09" stroke="#91eaff" stroke-opacity=".21" stroke-width=".8"/>
+    </pattern>
+    <circle id="via" r="4.5" fill="#eaf2ff" stroke="#678db6" stroke-width="2"/>
+    <g id="led">
+      <circle class="motion" r="7" fill="none" stroke="currentColor" stroke-width="2">
+        <animate attributeName="r" values="5;16;16" dur="4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.6;0;0" keyTimes="0;.15;.7;1" dur="4s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="4.5" fill="currentColor"/><circle r="1.8" fill="#eaf2ff"/>
+    </g>
+    <!-- Routing is relative to the centre of the package. -->
+    <path id="busA" d="M-150 165l-88-44h-48l-34-17"/>
+    <path id="busB" d="M-126 195l-90 45h-42l-56 28"/>
+    <path id="busC" d="M-72 126l-48-24V76l-104-52V0"/>
+    <path id="busD" d="M-78 219l-58 29v22l-100 50"/>
+    <g id="routing">
+      <g class="trace">
+        <path d="M-162 171l-46-23h-68m126 35-48 24h-62m122-18-62 31h-88m174-19-110 55h-24m158-43-64 32v20l-110 55m198-95-52 26v40l-58 29m134-83-40 20v32m64-40-26 13v58"/>
+        <path d="M-138 159l-102-51h-26m146 42-96-48V82l-112-56m220 118-90-45V74l-56-28m158 92-74-37V56l-88-44m198 108-38-19V36m62 72-26-13V58m50 38-16-8V0"/>
+        <use xlink:href="#busA"/><use xlink:href="#busB"/><use xlink:href="#busC"/><use xlink:href="#busD"/>
+      </g>
+      <use xlink:href="#via" x="-276" y="148"/><use xlink:href="#via" x="-260" y="207"/>
+      <use xlink:href="#via" x="-288" y="220"/><use xlink:href="#via" x="-266" y="108"/>
+      <use xlink:href="#via" x="-254" y="46"/><use xlink:href="#via" x="-98" y="36"/>
+      <use xlink:href="#via" x="-82" y="289"/><use xlink:href="#via" x="-248" y="256"/>
+    </g>
+    <path id="body" d="M-164 160q-8-4 0-8L-8 74q8-4 16 0l156 78q8 4 0 8L8 238q-8 4-16 0Z"/>
+    <g id="pin" stroke-linejoin="round">
+      <path d="M0 0l-12 6v7l-10 5" fill="none" stroke="#172746" stroke-width="7"/>
+      <path d="M0-2l-12 6v7l-10 5" fill="none" stroke="#a7bad4" stroke-width="5"/>
+      <path d="M-12 10l-10 5" stroke="#e4f6ff" stroke-width="4"/>
+    </g>
+    <g id="bank">
+      <use xlink:href="#pin"/><use xlink:href="#pin" x="12" y="6"/><use xlink:href="#pin" x="24" y="12"/>
+      <use xlink:href="#pin" x="36" y="18"/><use xlink:href="#pin" x="48" y="24"/><use xlink:href="#pin" x="60" y="30"/>
+    </g>
+    <g id="pins"><use xlink:href="#bank" x="-150" y="169"/><use xlink:href="#bank" x="-78" y="205"/></g>
+  </defs>
+
+  <g clip-path="url(#panel)">
+    <rect width="1200" height="320" fill="url(#board)"/>
+    <rect width="1200" height="320" fill="url(#dots)"/>
+    <g transform="translate(930 0)">
+      <ellipse cx="0" cy="165" rx="342" ry="226" fill="url(#aura)"/>
+      <use xlink:href="#routing"/><use xlink:href="#routing" transform="scale(-1 1)"/>
+      <g class="motion pulse">
+        <use xlink:href="#busA" stroke="#00796d">
+          <animate attributeName="stroke-dashoffset" from="-216" to="144" dur="5s" repeatCount="indefinite"/>
+        </use>
+        <use xlink:href="#busB" stroke="#345ecb">
+          <animate attributeName="stroke-dashoffset" from="0" to="-360" dur="6s" repeatCount="indefinite"/>
+        </use>
+        <use xlink:href="#busC" stroke="#345ecb" transform="scale(-1 1)">
+          <animate attributeName="stroke-dashoffset" from="-145" to="215" dur="5.5s" repeatCount="indefinite"/>
+        </use>
+        <use xlink:href="#busD" stroke="#00796d" transform="scale(-1 1)">
+          <animate attributeName="stroke-dashoffset" from="-64" to="-424" dur="4.5s" repeatCount="indefinite"/>
+        </use>
+      </g>
+      <use xlink:href="#led" color="#00796d" x="-320" y="104"/>
+      <use xlink:href="#led" color="#345ecb" x="-314" y="268"/>
+      <use xlink:href="#led" color="#345ecb" x="62" y="58"/>
+      <use xlink:href="#led" color="#00796d" x="136" y="270"/>
+      <use xlink:href="#via" x="-62" y="58"/>
+      <path d="M-196 173h-96l-26-13M196 173h96M-202 183h-66" class="trace"/>
+      <use xlink:href="#via" x="-318" y="160"/><use xlink:href="#via" x="-268" y="183"/>
+
+      <!-- Package, leads and programmable logic array. -->
+      <use xlink:href="#body" y="26" fill="#081529" opacity=".22"/>
+      <use xlink:href="#body" y="18" fill="#071127" stroke="#0f2545" stroke-width="3"/>
+      <path d="M-168 156h336v18L0 258l-168-84Z" fill="#0d1b34"/>
+      <use xlink:href="#body" y="14" fill="#12243c" stroke="url(#rim)" stroke-width="1.5"/>
+      <use xlink:href="#pins"/><use xlink:href="#pins" transform="scale(-1 1)"/>
+      <use xlink:href="#body" y="6" fill="#0a1325"/>
+      <use xlink:href="#body" fill="url(#package)" stroke="url(#rim)" stroke-width="2"/>
+      <g transform="matrix(1 .5 -1 .5 0 156)">
+        <rect x="-76" y="-76" width="152" height="152" rx="5" fill="none" stroke="#91addf" stroke-dasharray="2 5" stroke-width="4"/>
+        <circle cx="-74" cy="74" r="4.5" fill="#a7f3ff"/>
+        <rect x="-68" y="-68" width="136" height="136" rx="7" fill="#090f26" stroke="#658dc2" stroke-width="2"/>
+      </g>
+      <path d="M-131 131H131v21L0 218l-131-66Z" fill="#0b182e"/>
+      <path d="M-131 131v19L0 216v-20Z" fill="#175064"/>
+      <path d="M-130 142 0 207l130-65" fill="none" stroke="url(#rim)" stroke-width="2"/>
+      <g transform="matrix(1 .5 -1 .5 0 131)">
+        <rect x="-67" y="-67" width="134" height="134" rx="6" fill="url(#glass)" stroke="url(#rim)" stroke-width="3"/>
+        <rect x="-63" y="-63" width="126" height="126" rx="3" fill="url(#cells)"/>
+        <path class="motion" d="M-55-55h12v12h-12zM29-41h12v12H29zM43 43h12v12H43zM-41 29h12v12h-12z" fill="#7effe1" opacity=".4">
+          <animate attributeName="opacity" values=".1;.68;.1" dur="5s" repeatCount="indefinite"/>
+        </path>
+        <path d="M-37-22l22 22-22 22M-4 22h39" fill="none" stroke="#072338" stroke-width="16" stroke-linejoin="round"/>
+        <path d="M-37-25l22 22-22 22" fill="none" stroke="#dbfffa" stroke-width="12" stroke-linejoin="round"/>
+        <path d="M-4 19h39" stroke="#56f4d0" stroke-width="12"/>
+      </g>
+    </g>
+
+    <text x="64" y="54" font-size="20" fill="#354e70"><tspan fill="#00796d" font-weight="bold">~ $</tspan> whoami</text>
+    <rect x="199" y="38" width="10" height="19" fill="#00796d" opacity=".4"/>
+    <rect class="motion" x="199" y="38" width="10" height="19" fill="#00796d">
+      <animate attributeName="opacity" values=".1;1;.1" dur="3s" repeatCount="indefinite"/>
+    </rect>
+    <!-- Custom lowercase wordmark with a slashed zero. -->
+    <g transform="translate(64 82)" fill="#132540" fill-rule="evenodd" aria-label="dom0ng">
+      <path d="M46 0h17v82H46v-6q-6 7-18 7C9 83 0 70 0 51s10-32 28-32q11 0 18 7zM17 51q0 17 15 17t15-17-15-17-15 17Z"/>
+      <path d="M106 19q32 0 32 32t-32 32-32-32 32-32Zm0 15q-15 0-15 17t15 17 15-17-15-17Z"/>
+      <path d="M149 20h17v7q6-8 18-8 13 0 19 10 7-10 21-10 22 0 22 25v38h-17V46q0-12-11-12t-12 13v35h-17V46q0-12-11-12t-12 13v35h-17Z"/>
+      <path fill="#00796d" d="M292 0q34 0 34 36v11q0 36-34 36t-34-36V36q0-36 34-36Zm-17 48 29-29q-4-4-12-4-17 0-17 21Zm34-13-29 29q4 4 12 4 17 0 17-21Z"/>
+      <path d="M338 20h17v7q7-8 19-8 23 0 23 26v37h-17V48q0-14-12-14-13 0-13 15v33h-17Z"/>
+      <path d="M454 20h17v57q0 29-33 29h-22V92h22q16 0 16-15v-4q-7 7-18 7-28 0-28-30t28-31q12 0 18 7Zm-14 14q-15 0-15 16t15 16 15-16-15-16Z"/>
+    </g>
+    <text x="64" y="225" font-size="18" textLength="520" lengthAdjust="spacingAndGlyphs" fill="#132540"><tspan fill="#00796d" font-weight="bold">Red Team</tspan> | Hardware, Software &amp; Architecte Digital</text>
+    <g fill="none" stroke="#00796d" stroke-width="2" stroke-linejoin="round">
+      <circle cx="68" cy="270" r="4"/>
+      <path d="M72 270h36v-14h24v14h24v-14h48v14h24v-14h24v14h48"/>
+      <path d="M300 270h227" opacity=".4"/>
+      <circle cx="531" cy="270" r="4"/>
+    </g>
+  </g>
+  <rect x=".75" y=".75" width="1198.5" height="318.5" rx="19.25" fill="none" stroke="#c4d5ea" stroke-width="1.5"/>
+</svg>

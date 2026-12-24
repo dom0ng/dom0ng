@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="map1202">
+  <linearGradient id="base" x2=".6" y2="1">
+    <stop stop-color="#273e62"/><stop offset="1" stop-color="#0b1324"/>
+  </linearGradient>
+  <rect x=".75" y=".75" width="46.5" height="46.5" rx="10" fill="url(#base)" stroke="#536785" stroke-width="1.5"/>
+  <g color="#ff9c8b" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+    <g transform="rotate(-30 24 24)">
+      <path d="M6 16h33v16H6v-5a3 3 0 0 0 0-6ZM39 18h4m-4 5h4m-4 6h4"/>
+      <path d="M13 20h7v8h-7zm10 0h7v8h-7z" fill="currentColor" stroke="none"/>
+      <path d="M34 20v8" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="40" viewBox="0 0 136 40" fill="none">
+  <style>
+    @media (prefers-reduced-motion: reduce) { .motion { display: none } }
+  </style>
+  <rect x=".75" y=".75" width="134.5" height="38.5" rx="8" fill="#101e34" stroke="#425e80" stroke-width="1.5"/>
+  <path d="M36 1v38" stroke="#425e80"/>
+  <g stroke="#68eacf" stroke-width="2" stroke-linejoin="round">
+    <rect x="10" y="12" width="16" height="16" rx="3"/>
+    <path d="M14 8v4m8-4v4m-8 16v4m8-4v4M6 16h4m-4 8h4m16-8h4m-4 8h4M15 17h6v6h-6Z"/>
+  </g>
+  <path d="M46 10h80M46 20h80M46 30h80" stroke="#3f5c7e" stroke-dasharray="2 3"/>
+  <path d="M46 27h10V13h14v14h12V13h28v14h16" stroke="#62e2cf" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle class="motion" r="3" fill="#e3fff9">
+    <animateMotion path="M46 27h10V13h14v14h12V13h28v14h16" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.9;1" dur="5s" repeatCount="indefinite"/>
+  </circle>
+</svg>

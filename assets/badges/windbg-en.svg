@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="106" height="28" viewBox="0 0 106 28" role="img" aria-labelledby="title" xml:lang="en">
+  <title id="title">Debugger · WinDbg</title>
+  <rect width="106" height="28" rx="5" fill="#7dcfff"/>
+  <path d="M5 0H34V28H5a5 5 0 0 1-5-5V5a5 5 0 0 1 5-5Z" fill="#192333"/>
+  <g transform="translate(8 5) scale(.75)" color="#7dcfff" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2" y="3" width="20" height="17" rx="2"/><path d="M2 8h20M6 5.5h.2M6 11l3 3-3 3m6-1h5"/>
+  </g>
+  <text x="70" y="18.5" text-anchor="middle" font-family="Arial, 'Liberation Sans', sans-serif" font-size="12.5" font-weight="bold" fill="#091221">WinDbg</text>
+</svg>

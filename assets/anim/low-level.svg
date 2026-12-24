@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="40" viewBox="0 0 136 40" fill="none">
+  <rect x=".75" y=".75" width="134.5" height="38.5" rx="8" fill="#101e34" stroke="#425e80" stroke-width="1.5"/>
+  <path d="M36 1v38" stroke="#425e80"/>
+  <path d="M10 8H7v24h3M26 8h3v24h-3M13 16l4 4-4 4m6 0h4" stroke="#abc9f6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M46 12h80m-80 16h80" stroke="#516a93" stroke-width="9" stroke-dasharray="7 3"/>
+  <path d="M46 12h7m13 0h7m3 0h7m23 0h7M56 28h7m23 0h7m3 0h7m13 0h7" stroke="#9fbdf0" stroke-width="9"/>
+  <style>@media (prefers-reduced-motion: reduce) { .motion { display: none } }</style>
+  <rect class="motion" x="45" y="6" width="9" height="12" fill="#7bffe2" rx="2">
+    <animate attributeName="x" values="45;55;65;75;85;95;105;115;115;105;95;85;75;65;55;45" calcMode="discrete" dur="9s" repeatCount="indefinite"/>
+  </rect>
+</svg>

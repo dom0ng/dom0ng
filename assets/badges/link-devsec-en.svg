@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="193" height="28" viewBox="0 0 193 28" role="img" aria-label="software dev + security">
+  <title>software dev + security</title>
+  <rect width="193" height="28" rx="5" fill="#76ceff"/>
+  <path d="M5 0H34V28H5a5 5 0 0 1-5-5V5a5 5 0 0 1 5-5Z" fill="#192333"/>
+  <g transform="translate(8 5) scale(.75)" color="#76ceff" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 2 3.5 5.5V11q0 7 8.5 11 8.5-4 8.5-11V5.5Z"/><path d="m8 12 3 3 5-6"/>
+  </g>
+  <text x="113.5" y="18.5" text-anchor="middle" font-family="Arial, 'Liberation Sans', sans-serif" font-size="12.5" font-weight="bold" fill="#091221">software dev + security</text>
+</svg>

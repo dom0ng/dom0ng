@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="40" viewBox="0 0 136 40" fill="none">
+  <style>
+    @media (prefers-reduced-motion: reduce) { .motion { display: none } }
+  </style>
+  <rect x=".75" y=".75" width="134.5" height="38.5" rx="8" fill="#101e34" stroke="#425e80" stroke-width="1.5"/>
+  <path d="M36 1v38" stroke="#425e80"/>
+  <g stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m13 15-5 5 5 5m10-10 5 5-5 5m-3-14-4 18" stroke="#91baff"/>
+    <path d="M47 11h15m6 0h29M55 20h10m6 0h20m6 0h23M47 29h15" stroke="#7891c4"/>
+    <path d="M47 11h15m9 9h20M47 29h15" stroke="#a8ceff"/>
+    <path d="M97 20h23" stroke="#60e4d1"/>
+    <path class="motion" d="M68 29h34" stroke="#7fb2ff" stroke-dasharray="34 34">
+      <animate attributeName="stroke-dashoffset" values="34;0;0;34;34" keyTimes="0;.42;.75;.93;1" dur="6s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="102" height="28" viewBox="0 0 102 28" role="img" aria-labelledby="title" xml:lang="en">
+  <title id="title">Web · Mullvad</title>
+  <rect width="102" height="28" rx="5" fill="#ffd378"/>
+  <path d="M5 0H34V28H5a5 5 0 0 1-5-5V5a5 5 0 0 1 5-5Z" fill="#192333"/>
+  <g transform="translate(8 5) scale(.75)" color="#ffd378" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="10"/><path d="M6 18v-5q0-7 6-7l5 2-2 3 5 3-5 2-1 4" fill="currentColor" stroke="none"/><circle cx="12" cy="10" r="1.3" fill="#192333" stroke="none"/><path d="M3 14h5m-4 3h4" stroke="#192333" stroke-width="1.4"/>
+  </g>
+  <text x="68" y="18.5" text-anchor="middle" font-family="Arial, 'Liberation Sans', sans-serif" font-size="12.5" font-weight="bold" fill="#091221">Mullvad</text>
+</svg>

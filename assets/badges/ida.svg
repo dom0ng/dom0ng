@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="28" viewBox="0 0 80 28" role="img" aria-labelledby="title" xml:lang="fr">
+  <title id="title">Désassembleur · IDA</title>
+  <rect width="80" height="28" rx="5" fill="#ff9b91"/>
+  <path d="M5 0H34V28H5a5 5 0 0 1-5-5V5a5 5 0 0 1 5-5Z" fill="#192333"/>
+  <g transform="translate(8 5) scale(.75)" color="#ff9b91" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 4h14v5H5zM5 15h5v5H5zm9 0h5v5h-5zM12 9v3m-5 3v-3h10v3"/>
+  </g>
+  <text x="57" y="18.5" text-anchor="middle" font-family="Arial, 'Liberation Sans', sans-serif" font-size="12.5" font-weight="bold" fill="#091221">IDA</text>
+</svg>

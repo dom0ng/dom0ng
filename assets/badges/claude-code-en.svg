@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="122" height="28" viewBox="0 0 122 28" role="img" aria-labelledby="title" xml:lang="en">
+  <title id="title">AI tooling: Claude Code</title>
+  <rect width="122" height="28" rx="5" fill="#ffac85"/>
+  <path d="M5 0H34V28H5a5 5 0 0 1-5-5V5a5 5 0 0 1 5-5Z" fill="#192333"/>
+  <g transform="translate(8 5) scale(.75)" color="#ffac85" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="currentColor" stroke="none" fill-rule="evenodd" d="M4 5h16v6h3v5h-4v4h-2v-4h-2v4h-2v-4h-2v4H9v-4H7v4H5v-4H1v-5h3ZM7 9v4h2V9Zm8 0v4h2V9Z"/>
+  </g>
+  <text x="78" y="18.5" text-anchor="middle" font-family="Arial, 'Liberation Sans', sans-serif" font-size="12.5" font-weight="bold" fill="#091221">Claude Code</text>
+</svg>

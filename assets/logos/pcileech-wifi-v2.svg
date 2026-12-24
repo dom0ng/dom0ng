@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="pcileech-wifi-v2">
+  <linearGradient id="base" x2=".6" y2="1">
+    <stop stop-color="#273e62"/><stop offset="1" stop-color="#0b1324"/>
+  </linearGradient>
+  <rect x=".75" y=".75" width="46.5" height="46.5" rx="10" fill="url(#base)" stroke="#536785" stroke-width="1.5"/>
+  <g color="#58f1ce" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+    <path d="M15 4v5m9-5v5m9-5v5M15 39v5m9-5v5m9-5v5M4 15h5m-5 9h5m-5 9h5m30-18h5m-5 9h5m-5 9h5" stroke="currentColor" opacity=".8"/>
+    <rect x="8.5" y="8.5" width="31" height="31" rx="6" fill="#111e34" stroke="currentColor" stroke-width="1.6"/>
+    <path d="M12 20Q24 9 36 20M16 25q8-8 16 0M20 30q4-4 8 0"/>
+    <circle cx="24" cy="34" r="1.8" fill="currentColor" stroke="none"/>
+  </g>
+</svg>
