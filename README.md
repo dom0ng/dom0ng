@@ -303,7 +303,7 @@ Unreleased project : `pcileech-sata`, `pcileech-xhci`, `pcileech-nvme`, `pcileec
 - Math and logic are never perfect — always improving.
 - Greetings from **Talented Paster**
 
-![image](https://github.com/dom0ng/dom0ng/blob/main/image.png)
+![image](assets/image.png)
 
 </details>
 

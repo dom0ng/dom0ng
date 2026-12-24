@@ -303,7 +303,7 @@ Projets non publiés : `pcileech-sata`, `pcileech-xhci`, `pcileech-nvme`, `pcile
 - Les maths et la logique ne sont jamais parfaites — toujours en progrès.
 - Salutations de **Talented Paster**
 
-![image](https://github.com/dom0ng/dom0ng/blob/main/image.png)
+![image](assets/image.png)
 
 </details>
 
