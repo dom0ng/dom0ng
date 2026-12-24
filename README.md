@@ -303,7 +303,7 @@ Unreleased project : `pcileech-sata`, `pcileech-xhci`, `pcileech-nvme`, `pcileec
 - Math and logic are never perfect — always improving.
 - Greetings from **Talented Paster**
 
-![image](assets/image.png)
+![Steam — Vivado Design Suite: Recent Activity](assets/anim/vivado-steam.svg)
 
 </details>
 

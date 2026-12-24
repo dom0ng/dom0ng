@@ -303,7 +303,7 @@ Projets non publiés : `pcileech-sata`, `pcileech-xhci`, `pcileech-nvme`, `pcile
 - Les maths et la logique ne sont jamais parfaites — toujours en progrès.
 - Salutations de **Talented Paster**
 
-![image](assets/image.png)
+![Steam — Vivado Design Suite: Recent Activity](assets/anim/vivado-steam.svg)
 
 </details>
 
